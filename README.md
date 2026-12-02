@@ -190,3 +190,4 @@ RF1–RF12, RNF1–RNF6 y RN1–RN8 del SRS. La matriz de trazabilidad (requerim
 
 ## Contribuciones 
 Salim: Diesño y Coordinación del proyecto
+Yusef: Diseño y pruebas
