@@ -38,10 +38,10 @@
 
 {#if compact}
 	<div
-		class="flex min-w-0 flex-col items-center rounded-md border border-line bg-bg/60 px-1 py-1"
-		style="border-top:2px solid {m.color}"
+		class="flex min-w-0 items-center justify-between rounded-md border border-line border-l-2 bg-bg/60 px-2 py-0.5 @[13rem]:flex-col @[13rem]:justify-start @[13rem]:border-l @[13rem]:border-t-2 @[13rem]:px-0.5 @[13rem]:py-1"
+		style="border-left-color:{m.color};border-top-color:{m.color}"
 	>
-		<span class="text-[10px] font-semibold tracking-wider text-muted uppercase">{m.label}</span>
+		<span class="truncate text-[10px] leading-tight font-semibold tracking-wide text-muted uppercase @[13rem]:w-full @[13rem]:text-center @[13rem]:text-[9px] @[13rem]:tracking-tight" title={m.long}>{m.label}</span>
 		{#if value != null}
 			<span class="font-display text-base leading-tight font-bold" style="color:{m.color}">{value.toFixed(1)}</span>
 		{:else}
