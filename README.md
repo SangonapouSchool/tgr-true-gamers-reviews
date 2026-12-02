@@ -187,3 +187,6 @@ tests/                 unit.test.js, integration.test.js
 ## Requerimientos cubiertos
 
 RF1–RF12, RNF1–RNF6 y RN1–RN8 del SRS. La matriz de trazabilidad (requerimiento → historia → pantalla → prueba) está en `proyecto_srs.pdf`, sección 6.
+
+## Contribuciones 
+Salim: Diesño y Coordinación del proyecto
